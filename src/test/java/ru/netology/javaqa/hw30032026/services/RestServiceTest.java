@@ -1,4 +1,5 @@
 package ru.netology.javaqa.hw30032026.services;
+
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -12,8 +13,8 @@ public class RestServiceTest {
 //            "3, 20000, 3000, 10000",
 //            "2, 150000, 60000, 100000"
 //})
-    @CsvFileSource(files ="src/test/resources/rest.csv")
-    public void monthServiceTestFirst(int expected, int treshold, int expences,int income) {
+    @CsvFileSource(files = "src/test/resources/rest.csv")
+    public void monthServiceTestFirst(int expected, int treshold, int expences, int income) {
         RestService service = new RestService();
 
         //int income = 10000;
@@ -26,7 +27,7 @@ public class RestServiceTest {
         // производим проверку (сравниваем ожидаемый и фактический):
         Assertions.assertEquals(expected, actual);
     }
-    }
+}
 
 //    @Test
 //    public void monthServiceTestSecond() {
